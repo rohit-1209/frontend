@@ -1,0 +1,30 @@
+/* Removes border roundness from the entire AG Grid container */
+.ag-root-wrapper {
+  border-radius: 0 !important;
+}
+
+/* Removes roundness from individual cells and headers (optional, for consistency) */
+.ag-cell,
+.ag-header-cell {
+  border-radius: 0 !important;
+}
+.ag-theme-quartz .ag-root-wrapper {
+  border-radius: 0 !important;
+}
+
+.ag-theme-quartz .ag-cell,
+.ag-theme-quartz .ag-header-cell {
+  border-radius: 0 !important;
+}
+.updated-data-stats-container {
+  padding: 20px;
+}
+
+.ag-grid-container {
+  height: 500px;
+  width: 100%;
+  margin-top: 20px;
+  border-radius: 0; /* remove table border roundness */
+}
+
+

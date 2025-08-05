@@ -1,0 +1,21 @@
+.updated-data-summary {
+  font-family: 'Helvetica Neue', 'Helvetica', 'Arial';
+  color: #333;
+}
+
+.updated-data-summary h3 {
+  margin-bottom: 20px;
+  font-size: 1.4rem;
+  background-color: #000;
+  color: #fff;
+  padding: 8px 16px;
+  margin-left: -16px;
+  margin-right: -16px;
+}
+
+.updated-data-summary .summary-box {
+  background: #fff;
+
+  padding: 20px;
+
+}

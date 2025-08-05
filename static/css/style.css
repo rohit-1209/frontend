@@ -1,0 +1,228 @@
+/* static/css/style.css */
+
+body {
+    font-family: 'Helvetica Neue';
+    background-color: #f8f9fa;
+    color: #131212;
+    font-size: 12px;  /* This line sets the font size to 14 pixels */
+
+}
+
+.navbar-brand {
+    display: flex;
+    justify-content: center; /* Aligns children horizontally center */
+    align-items: flex-end; /* Aligns children vertically center */
+    margin: 0px;
+    padding: 0px;
+}
+
+
+#chat-container {
+    height: 95%;
+    overflow-y: scroll;
+    margin: 5px auto;
+    border: 1px solid #ddd;
+    padding: 10px;
+    width: 100%;
+    font-size: 15px;  /* This line sets the font size to 12 pixels */
+    /* background-color: #fff; */
+}
+
+#chat-form {
+    height: 5%;
+    
+    width: 100%;
+
+}
+
+#chat-form input[type="text"] {
+    width: calc(100% - 80px);
+    padding: 8px;
+    margin-right: 1px;
+    border: 1px solid #ddd;
+    font-size: 15px;  
+
+}
+
+#chat-container, #chat-form {
+    font-size: inherit;
+    width: 100%; 
+ }
+
+#feedback-form {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    font-size: 14px;  
+
+}
+
+#feedback-form input[type="text"] {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    font-size: 14px;  
+
+}
+
+#feedback {
+    width: 100%;
+    height: 200px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    resize: vertical;
+    font-size: 14px;  
+
+}
+
+#feedback-form .btn {
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    transition-duration: 0.4s;
+    border-radius: 5px;
+}
+
+.chat-completed {
+    display: inline-block;
+    text-align: left;
+
+}
+
+.assistant {
+    /* white-space: nowrap; Remove all whitespace */
+    overflow-wrap: break-word;
+    display: inline-block;
+    padding: 8px;
+    /* align-items: center; */
+    padding-bottom: 0px;
+    border-radius: 20px;
+    background-color: rgba(239,125,45,255);
+    text-align: left;
+    margin-bottom: 10px;
+    margin-right: 90px;
+    word-wrap: break-word;
+}
+
+.assistant br:nth-child(odd) {
+    display: none; /* Hide every other `<br>` tag */
+  }
+
+.assistant  h2 {
+    float: left; /* Float heading to the left */
+    width: fit-content; /* Allow heading to adjust its width */
+  }
+
+.assistant ol {
+    margin-left: 5px; /* Adjust margin for wrapping */
+    margin-right: 5px; /* Adjust margin for wrapping */
+  }  
+  
+
+.user p {
+    background-color: #090909;
+    color: white;
+    padding: 10px;
+    padding-bottom: 10px;
+    margin-top: 10px;
+    border-radius: 20px;
+    padding-top: 10px;
+	float: right;
+    margin-bottom: 5px;
+   }
+
+.disclaimer {
+    width:100%;
+    left:0;
+    bottom:0;
+    }
+
+.disclaimer a { color: #f16e00; }    
+
+.spinner-border {
+width: 1rem;
+height: 1rem;
+}      
+
+
+.message-row {
+    display: flex;
+    align-items: flex-end; /* Align items to the bottom */
+    margin-bottom: 20px;
+  }
+.user-icon {
+    padding-left: 0;
+  }
+
+.button-container {
+    display: flex;
+
+  }
+
+.like-btn {
+    background-color: transparent;
+    border:none;
+    outline:none;
+}
+
+.dislike-btn {
+    background-color: transparent;
+    border:none;
+    outline:none;
+}
+
+.feedback-section {
+    position: relative;
+    padding: 20px; /* Add padding to ensure content does not overlap with the close icon */
+    border: 1px solid #100d0d; 
+    border-radius: 5px; 
+ } 
+
+ button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed; 
+}
+
+#toggle-button {
+    position: fixed;
+    top: 50%; /* Center vertically */
+    right: 0;
+    transform: translateY(-50%);
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+  }
+
+#feedback-section {
+    display: none;
+    position: fixed;
+    right: 0;
+    top: 0;
+    width: 280px;
+    height: 80%;
+    background: white;
+    border-left: 1px solid #ccc;
+    padding: 20px;
+    box-sizing: border-box;
+    overflow-y: auto;
+  }
+
+  .btn-secondary {
+    background-color: #6c757d;
+    border-color: #6c757d;
+  }
+
+#ll-sm pt-1 pt-md-3 mb-3 mb-md-4 fw-bold {
+    color: white;
+  }
+
+#container-xxl position-relative z-1{
+    margin:0px;
+    padding: 0px;
+}

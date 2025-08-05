@@ -1,0 +1,24 @@
+.fixed-header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1050; /* higher than default elements */
+}
+
+.fixed-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1050;
+  background-color: #212529; /* dark bg to test */
+
+}
+
+
+.fixed-header .navbar {
+  height: 85px;            /* matches .page-content margin */
+  display: flex;
+  align-items: center;
+}
+

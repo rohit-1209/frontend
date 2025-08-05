@@ -1,0 +1,66 @@
+/* Optional: style the note text */
+.note {
+  font-size: 0.9rem;
+  color: #6c757d;
+}
+
+/* Optional: spinner layout */
+.loading-container {
+  display: flex;
+  align-items: center;
+}
+#dataSummaryContainer {
+  font-family: 'Helvetica Neue', 'Helvetica', 'Arial';
+  color: #333;
+}
+
+.summary-box {
+  background-color: #ffffff;
+
+
+  padding: 20px;
+  margin-bottom: 25px;
+
+}
+
+
+
+.summary-box h4 {
+  margin-bottom: 15px;
+  color: #2c3e50;
+  font-size: 1.2rem;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 5px;
+}
+
+.summary-content {
+  padding-left: 10px;
+  line-height: 1.6;
+}
+
+.summary-content span {
+  display: inline-block;
+  margin: 4px 8px 4px 0;
+  background-color: #f4f4f4;
+  padding: 5px 12px;
+
+  font-size: 0.95rem;
+  color: #555;
+}
+/* Adjust this if your header is taller */
+.page-content {
+  margin-top: 90px !important;;
+}
+body {
+  padding-top: 90px; /* height of your fixed header */
+}
+body, html, #root {
+  font-family: 'Helvetica Neue', 'Helvetica', 'Arial';
+}
+
+.error-message {
+  color: #d9534f;
+  font-weight: bold;
+  margin-top: 10px;
+}
+

@@ -1,0 +1,17 @@
+/* Add this to your CSS file */
+.square-logo {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  background-color: #000; /* Black background */
+  padding: 4px;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 4px;
+}

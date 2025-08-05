@@ -1,0 +1,29 @@
+include:
+  - project: 'to-be-continuous/docker'
+    ref: '5.3.0'
+    file: '/templates/gitlab-ci-docker.yml'
+
+variables:
+  DOCKER_TRIVY_DISABLED: 'true'
+  DOCKER_SBOM_DISABLED: 'true'
+  HADOLINT_IGNORE: DL3008  # Ignore specific Hadolint warning
+  GIT_DEPTH: "0"           # Clone full repository history
+
+.docker:
+  variables:
+    DOCKER_BUILD_ARGS: >-
+      --build-arg HTTP_PROXY
+      --build-arg HTTPS_PROXY
+      --build-arg NO_PROXY
+
+docker-publish:
+  extends: .docker-base
+  image:
+    name: "$DOCKER_SKOPEO_IMAGE"
+    entrypoint: [""]
+  stage: publish
+  before_script:
+    - microdnf install -y gawk 
+    - !reference [.docker-scripts]
+  rules:
+    - when: always

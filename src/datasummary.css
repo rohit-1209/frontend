@@ -1,0 +1,41 @@
+.data-summary-container {
+  background-color: #fdfdfd;
+  border: 1px solid #e0e0e0;
+
+  padding: 25px;
+  margin-top: 30px;
+
+  font-family: 'Helvetica Neue', 'Helvetica', 'Arial';
+}
+
+.summary-heading {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  color: #333;
+  border-bottom: 2px solid #ccc;
+  padding-bottom: 5px;
+}
+
+.summary-box {
+  margin-bottom: 25px;
+}
+
+.summary-box h4 {
+  font-size: 1.2rem;
+  color: #444;
+  margin-bottom: 10px;
+}
+
+.column-group {
+  margin-bottom: 15px;
+}
+
+ul {
+  list-style-type: disc;
+  margin-left: 20px;
+  padding-left: 10px;
+}
+
+li {
+  margin-bottom: 5px;
+}

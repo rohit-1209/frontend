@@ -1,0 +1,16 @@
+.ag-theme-alpine .ag-cell {
+  font-size: 14px;
+}
+.data-statistics-heading {
+  background-color: white;
+  padding: 10px;
+  font-weight: bold;
+  border: 1px solid lightgray;
+}
+.ag-theme-alpine {
+  border-radius: 0 !important;
+}
+
+.ag-root-wrapper {
+  border-radius: 0 !important;
+}
